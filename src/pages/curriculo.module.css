@@ -1,0 +1,88 @@
+.container {
+  margin-top: 56px;
+  margin-bottom: 80px;
+}
+
+.headerStack {
+  align-items: center;
+  text-align: center;
+}
+
+
+.avatar {
+  width: 140px !important;
+  height: 140px !important;
+  margin-bottom: 8px;
+  padding: 4px; 
+  background: linear-gradient(45deg, #FF7043, #FFCA28, #B39DDB); 
+  box-shadow: 0px 0px 30px rgba(255, 112, 67, 0.4); /* Glow laranjado */
+}
+
+.nameGradient {
+  background: linear-gradient(45deg, #FF7043, #B39DDB);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
+}
+
+.contactButtons {
+  margin-top: 16px;
+}
+
+.section {
+  margin-top: 72px;
+}
+
+.sectionTitle {
+  padding-bottom: 8px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1); 
+}
+
+.sectionText {
+  margin-top: 16px !important;
+  line-height: 1.8 !important;
+}
+
+.projectsGrid {
+  margin-top: 16px !important;
+}
+
+
+.projectCard {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid rgba(255, 255, 255, 0.08); 
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease !important;
+  overflow: hidden;
+}
+
+.projectCard:hover {
+  transform: translateY(-6px);
+  border-color: rgba(179, 157, 219, 0.5); 
+  box-shadow: 0px 12px 30px rgba(0, 0, 0, 0.5) !important; 
+}
+
+.cardActionArea {
+  display: flex !important;
+  flex-direction: column;
+  align-items: flex-start !important; 
+  justify-content: flex-start !important; 
+  height: 100%;
+  text-align: left;
+  width: 100%;
+}
+
+.cardMedia {
+  width: 100%; 
+  object-fit: cover; 
+}
+
+.cardContent {
+  flex-grow: 1;
+  width: 100%; 
+}
+
+.projectSubtitle {
+  margin-bottom: 12px !important;
+}
